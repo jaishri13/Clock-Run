@@ -1,0 +1,8 @@
+{
+  "name": "clock",
+  "version": "1.0.0",
+  "description": "Simple analog clock web project",
+  "scripts": {
+    "dev": "npx http-server . -o"
+  }
+}
